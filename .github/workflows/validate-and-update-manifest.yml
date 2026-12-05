@@ -1,0 +1,43 @@
+name: Validate Chapters and Rebuild Manifest
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'class-*/**/*.json'
+      - 'catalogue/*.json'
+      - 'schemas/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-sync-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate all chapter JSON files
+        run: python tools/validator.py --repo-dir . --fail-on-error
+
+      - name: Rebuild manifest.json
+        run: python tools/publisher.py --repo-dir . --rebuild-manifest-only --raw-base-url "https://raw.githubusercontent.com/${{ github.repository }}/main"
+
+      - name: Commit updated manifest.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet manifest.json; then
+            git add manifest.json
+            git commit -m "chore: rebuild manifest.json from validated chapters"
+            git push
+          else
+            echo "manifest.json is already up to date."
+          fi

@@ -1,0 +1,26 @@
+{
+  "repository": "ncert-learning-content",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-05T09:38:54Z",
+  "total_chapters": 1,
+  "published_chapters": 1,
+  "chapters": [
+    {
+      "class": 10,
+      "subject": "Science",
+      "subject_slug": "science",
+      "chapter_number": 1,
+      "chapter_id": "class-10-science-chapter-01",
+      "chapter_title": "Chemical Reactions and Equations",
+      "textbook": "NCERT Class 10 Science",
+      "language": "English",
+      "json_path": "class-10/science/chapter-01.json",
+      "json_url": "https://raw.githubusercontent.com/santhkhd/ncert/main/class-10/science/chapter-01.json",
+      "pdf_url": "https://ncert.nic.in/textbook/pdf/jesc101.pdf",
+      "content_version": 1,
+      "status": "published",
+      "verified": false,
+      "last_updated": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "id": "class-10-science-chapter-01",
+  "schema_version": "1.0",
+  "class": 10,
+  "subject": "Science",
+  "chapter_number": 1,
+  "chapter_title": "Chemical Reactions and Equations",
+  "textbook": "NCERT Class 10 Science",
+  "language": "English",
+  "status": "published",
+  "verified": false,
+  "content_version": 1,
+  "disclaimer": "These study notes, explanations, and answers are AI-generated using ChatGPT. They are provided for educational and revision purposes only. While efforts have been made to ensure accuracy, some information or answers may contain errors. Students are advised to verify answers with their NCERT textbooks and teachers. These notes are not an official NCERT publication.",
+  "source": {
+    "pdf_url": "https://ncert.nic.in/textbook/pdf/jesc101.pdf",
+    "page_start": 1,
+    "page_end": 16
+  },
+  "sections": [
+    {
+      "section_id": "sec-01-intro",
+      "section_type": "chapter_introduction",
+      "title": "Chapter Introduction",
+      "question_source": "summary",
+      "content": "In everyday life, substances undergo physical and chemical changes—milk turns sour, iron rusts in humid air, food is cooked, and fuels burn. Whenever a chemical change occurs, a chemical reaction has taken place. This chapter introduces how chemical reactions are represented concisely using balanced chemical equations, classifies the major types of reactions, and explains oxidation and reduction effects in daily life such as corrosion and rancidity."
+    },
+    {
+      "section_id": "sec-02-objectives",
+      "section_type": "learning_objectives",
+      "title": "Learning Objectives",
+      "question_source": "summary",
+      "bullets": [
+        "Distinguish physical changes from chemical changes using observable signs (gas evolution, colour change, precipitate formation, temperature change).",
+        "Write word equations and balance skeletal chemical equations using the Law of Conservation of Mass.",
+        "Classify reactions into Combination, Decomposition, Displacement, Double Displacement, and Redox reactions.",
+        "Recognize exothermic and endothermic processes in chemical and biological systems.",
+        "Explain corrosion and rancidity and list practical prevention methods."
+      ]
+    },
+    {
+      "section_id": "sec-03-explanation",
+      "section_type": "detailed_explanation",
+      "title": "Detailed Chapter Explanation",
+      "question_source": "summary",
+      "content": "A chemical reaction rearranges atoms by breaking existing chemical bonds in reactants and forming new bonds in products without creating or destroying mass. A skeletal equation becomes balanced when the count of atoms of every element is equal on both reactant (LHS) and product (RHS) sides. State symbols—(s) solid, (l) liquid, (g) gas, and (aq) aqueous solution—make equations more informative, along with reaction conditions written above or below the arrow."
+    },
+    {
+      "section_id": "sec-04-topics",
+      "section_type": "topic_wise_explanation",
+      "title": "Topic-wise Explanation",
+      "question_source": "summary",
+      "topics": [
+        {
+          "heading": "1. Characteristics of Chemical Reactions",
+          "explanation": "Chemical changes are typically accompanied by change in state, change in colour, evolution of a gas, formation of an insoluble precipitate, or release/absorption of heat.",
+          "example": "Burning a clean magnesium ribbon in air forms white ash of magnesium oxide (MgO) with a dazzling white flame."
+        },
+        {
+          "heading": "2. Balancing Chemical Equations",
+          "explanation": "To satisfy the Law of Conservation of Mass, balance the compound containing the maximum number of atoms first using whole-number coefficients without altering chemical formulas.",
+          "example": "3Fe(s) + 4H2O(g) -> Fe3O4(s) + 4H2(g)"
+        },
+        {
+          "heading": "3. Combination & Decomposition Reactions",
+          "explanation": "In a combination reaction, two or more reactants form one product. In a decomposition reaction, a single reactant breaks down into simpler substances by heat (thermal), electricity (electrolytic), or sunlight (photochemical).",
+          "example": "Combination: CaO + H2O -> Ca(OH)2 | Thermal Decomposition: CaCO3 -> CaO + CO2"
+        },
+        {
+          "heading": "4. Displacement & Double Displacement",
+          "explanation": "A more reactive element displaces a less reactive element from its salt solution. In double displacement, ions exchange between two aqueous reactants, often yielding a precipitate.",
+          "example": "Displacement: Fe + CuSO4 -> FeSO4 + Cu | Double Displacement: Na2SO4 + BaCl2 -> BaSO4(white ppt) + 2NaCl"
+        },
+        {
+          "heading": "5. Oxidation, Reduction, Corrosion & Rancidity",
+          "explanation": "Oxidation is gain of oxygen or loss of hydrogen; reduction is loss of oxygen or gain of hydrogen. Both happen simultaneously in redox reactions.",
+          "example": "CuO + H2 -> Cu + H2O (CuO is reduced; H2 is oxidised)."
+        }
+      ]
+    },
+    {
+      "section_id": "sec-05-definitions",
+      "section_type": "important_definitions",
+      "title": "Important Definitions",
+      "question_source": "summary",
+      "terms": [
+        {
+          "term": "Balanced Chemical Equation",
+          "meaning": "An equation in which the number of atoms of each element on the reactant side equals that on the product side.",
+          "example": "2Mg + O2 -> 2MgO"
+        },
+        {
+          "term": "Exothermic Reaction",
+          "meaning": "A reaction in which heat energy is released along with the formation of products.",
+          "example": "CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g) + Heat"
+        },
+        {
+          "term": "Endothermic Reaction",
+          "meaning": "A reaction in which energy (heat, light, or electricity) is absorbed from the surroundings.",
+          "example": "2AgCl(s) —(Sunlight)→ 2Ag(s) + Cl2(g)"
+        },
+        {
+          "term": "Precipitation Reaction",
+          "meaning": "A reaction producing an insoluble solid (precipitate) that separates out of the solution.",
+          "example": "Pb(NO3)2(aq) + 2KI(aq) -> PbI2(s) (yellow ppt) + 2KNO3(aq)"
+        },
+        {
+          "term": "Rancidity",
+          "meaning": "Slow oxidation of fats and oils in food items leading to unpleasant smell and taste.",
+          "example": "Flushing chip packets with nitrogen gas prevents rancidity."
+        }
+      ]
+    },
+    {
+      "section_id": "sec-06-key-concepts",
+      "section_type": "key_concepts",
+      "title": "Key Concepts",
+      "question_source": "summary",
+      "bullets": [
+        "Magnesium ribbon must be rubbed with sandpaper before burning to remove basic magnesium oxide/carbonate coating.",
+        "Quicklime (CaO) reacts vigorously with water to produce slaked lime Ca(OH)2, which reacts slowly with CO2 in air to form shiny white CaCO3 on walls.",
+        "Respiration is an exothermic process because glucose oxidises inside cells to release energy.",
+        "All decomposition reactions generally absorb energy (thermal, electrical, or light), making them endothermic.",
+        "Nitrogen acts as an inert antioxidant atmosphere inside snack packaging."
+      ]
+    },
+    {
+      "section_id": "sec-07-important-points",
+      "section_type": "important_points",
+      "title": "Important Exam Points",
+      "question_source": "summary",
+      "bullets": [
+        "Silver chloride (AgCl) and silver bromide (AgBr) decompose in sunlight and are used in black-and-white photography.",
+        "Lead nitrate on strong heating emits brown fumes of nitrogen dioxide (NO2) and forms yellow lead(II) oxide (PbO).",
+        "Iron nails dipped in blue CuSO4 turn brownish with a copper deposit while the solution turns pale green (FeSO4).",
+        "Always verify state symbols ((s), (l), (g), (aq)) and balancing coefficients in board answers."
+      ]
+    },
+    {
+      "section_id": "sec-09-textbook-qa",
+      "section_type": "textbook_questions_answers",
+      "title": "Textbook Questions and Answers",
+      "question_source": "textbook",
+      "qa_items": [
+        {
+          "question": "Why should a magnesium ribbon be cleaned before burning in air?",
+          "answer": "Magnesium reacts with atmospheric oxygen and moisture over time to form a protective layer of basic magnesium carbonate/oxide on its surface. Cleaning it with sandpaper removes this layer so the metal can burn smoothly in air.",
+          "marks": 2,
+          "question_source": "textbook"
+        },
+        {
+          "question": "Why is the amount of gas collected in one of the test tubes in Activity 1.7 (electrolysis of water) double the amount collected in the other?",
+          "answer": "During electrolysis, water splits according to 2H2O(l) -> 2H2(g) + O2(g). Hydrogen and oxygen are formed in a 2:1 molar/volume ratio, so the hydrogen gas volume is twice that of oxygen.",
+          "marks": 2,
+          "question_source": "textbook"
+        },
+        {
+          "question": "Why does the colour of copper sulphate solution change when an iron nail is dipped in it?",
+          "answer": "Iron is more reactive than copper and displaces it from aqueous copper sulphate: Fe(s) + CuSO4(aq) -> FeSO4(aq) + Cu(s). As blue CuSO4 converts into pale green FeSO4, the blue colour fades.",
+          "marks": 2,
+          "question_source": "textbook"
+        }
+      ]
+    },
+    {
+      "section_id": "sec-10-one-word",
+      "section_type": "one_word_questions",
+      "title": "One-word Questions",
+      "question_source": "ai_practice",
+      "qa_items": [
+        { "question": "Name the gas flushed in potato chip bags to prevent oxidation.", "answer": "Nitrogen", "marks": 1, "question_source": "ai_practice" },
+        { "question": "What is the common name of calcium oxide (CaO)?", "answer": "Quicklime", "marks": 1, "question_source": "ai_practice" },
+        { "question": "Name the brown fumes evolved when lead nitrate is heated.", "answer": "Nitrogen dioxide (NO2)", "marks": 1, "question_source": "ai_practice" }
+      ]
+    },
+    {
+      "section_id": "sec-11-very-short",
+      "section_type": "very_short_answer_questions",
+      "title": "Very Short Answer Questions (1–2 Marks)",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "Write a balanced equation for the thermal decomposition of ferrous sulphate crystals.",
+          "answer": "2FeSO4(s) —(Heat)→ Fe2O3(s) + SO2(g) + SO3(g)",
+          "marks": 1,
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Identify the substance oxidised and reduced in: MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2.",
+          "answer": "HCl is oxidised to Cl2; MnO2 is reduced to MnCl2.",
+          "marks": 2,
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "sec-12-short",
+      "section_type": "short_answer_questions",
+      "title": "Short Answer Questions (3 Marks)",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "Differentiate between combination and decomposition reactions with one balanced chemical equation for each.",
+          "answer": "In a combination reaction, two or more substances combine to form a single product (2H2 + O2 -> 2H2O). In a decomposition reaction, a single reactant breaks down into two or more simpler substances (CaCO3 —Heat→ CaO + CO2).",
+          "marks": 3,
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "A white salt on heating decomposes to give brown fumes and a yellow residue. Identify the salt and write the balanced equation.",
+          "answer": "The salt is lead(II) nitrate, Pb(NO3)2. Heating it produces yellow lead monoxide (PbO) and brown NO2 fumes: 2Pb(NO3)2(s) -> 2PbO(s) + 4NO2(g) + O2(g).",
+          "marks": 3,
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "sec-13-long",
+      "section_type": "long_answer_questions",
+      "title": "Long Answer Questions (5 Marks)",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "Explain the three types of decomposition reactions with balanced chemical equations and daily/laboratory examples.",
+          "answer": "1. Thermal Decomposition (by heat): 2FeSO4(s) -> Fe2O3(s) + SO2(g) + SO3(g); used in cement manufacturing via CaCO3 -> CaO + CO2.\n2. Electrolytic Decomposition (by electricity): 2H2O(l) -> 2H2(g) + O2(g); hydrogen collects at cathode and oxygen at anode in 2:1 volume ratio.\n3. Photolytic Decomposition (by sunlight): 2AgBr(s) -> 2Ag(s) + Br2(g); turns grey in light and is used in black-and-white photography.",
+          "marks": 5,
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "sec-14-fill-blanks",
+      "section_type": "fill_in_the_blanks",
+      "title": "Fill in the Blanks",
+      "question_source": "ai_practice",
+      "qa_items": [
+        { "question": "Reactions in which heat is absorbed are called __________ reactions.", "answer": "endothermic", "marks": 1, "question_source": "ai_practice" },
+        { "question": "The insoluble solid formed during a double displacement reaction is called a __________.", "answer": "precipitate", "marks": 1, "question_source": "ai_practice" },
+        { "question": "Silver turns black on exposure to air due to the formation of a coating of __________.", "answer": "silver sulphide (Ag2S)", "marks": 1, "question_source": "ai_practice" }
+      ]
+    },
+    {
+      "section_id": "sec-15-mcqs",
+      "section_type": "multiple_choice_questions",
+      "title": "Multiple Choice Questions",
+      "question_source": "ai_practice",
+      "mcqs": [
+        {
+          "question": "Which reaction occurs when calcium oxide reacts vigorously with water?",
+          "options": [
+            "Endothermic decomposition reaction",
+            "Exothermic combination reaction",
+            "Double displacement reaction",
+            "Photochemical reduction reaction"
+          ],
+          "correct_index": 1,
+          "explanation": "CaO + H2O -> Ca(OH)2 + Heat combines two reactants into one product while releasing heat."
+        },
+        {
+          "question": "What is the colour of lead iodide precipitate formed when potassium iodide is added to lead nitrate solution?",
+          "options": ["White", "Blue", "Yellow", "Green"],
+          "correct_index": 2,
+          "explanation": "Pb(NO3)2 + 2KI -> PbI2(s) + 2KNO3 produces a bright yellow precipitate of lead(II) iodide."
+        },
+        {
+          "question": "In the reaction ZnO + C -> Zn + CO, carbon acts as:",
+          "options": ["Oxidising agent", "Reducing agent", "Catalyst", "Precipitating agent"],
+          "correct_index": 1,
+          "explanation": "Carbon removes oxygen from ZnO and gets oxidised to CO, hence acting as the reducing agent."
+        },
+        {
+          "question": "Which of the following balances: _Fe + _H2O -> Fe3O4 + _H2?",
+          "options": ["2, 3, 3", "3, 4, 4", "4, 3, 2", "1, 4, 4"],
+          "correct_index": 1,
+          "explanation": "3Fe + 4H2O -> Fe3O4 + 4H2 equalizes 3 Fe, 8 H, and 4 O atoms on both sides."
+        }
+      ]
+    },
+    {
+      "section_id": "sec-16-true-false",
+      "section_type": "true_or_false",
+      "title": "True or False",
+      "question_source": "ai_practice",
+      "true_false_items": [
+        {
+          "statement": "Respiration is an exothermic reaction.",
+          "is_true": true,
+          "explanation": "Glucose combines with oxygen in cells to form CO2, H2O, and release usable energy."
+        },
+        {
+          "statement": "Balancing a chemical equation changes the chemical formula of products.",
+          "is_true": false,
+          "explanation": "Only stoichiometric coefficients before formulas can be changed, never subscripts."
+        },
+        {
+          "statement": "Barium sulphate formed from Na2SO4 and BaCl2 is soluble in water.",
+          "is_true": false,
+          "explanation": "BaSO4 forms as an insoluble white precipitate."
+        }
+      ]
+    },
+    {
+      "section_id": "sec-17-match",
+      "section_type": "match_the_following",
+      "title": "Match the Following",
+      "question_source": "ai_practice",
+      "match_pairs": [
+        { "left": "CaO + H2O -> Ca(OH)2", "right": "Combination reaction" },
+        { "left": "2AgCl —(Sunlight)→ 2Ag + Cl2", "right": "Photolytic decomposition" },
+        { "left": "Fe + CuSO4 -> FeSO4 + Cu", "right": "Displacement reaction" },
+        { "left": "Na2SO4 + BaCl2 -> BaSO4 + 2NaCl", "right": "Double displacement (Precipitation)" }
+      ]
+    },
+    {
+      "section_id": "sec-18-diagrams",
+      "section_type": "important_diagrams_labels",
+      "title": "Important Diagrams and Labels",
+      "question_source": "summary",
+      "diagrams": [
+        {
+          "title": "Electrolysis of Water Apparatus",
+          "description": "Plastic mug with two carbon electrodes immersed in acidulated water connected to a 6V battery; inverted test tubes collect H2 and O2.",
+          "labels": ["6V Battery & Switch", "Carbon Cathode (collects 2 vol H2)", "Carbon Anode (collects 1 vol O2)", "Rubber Stoppers", "Acidulated Water"]
+        },
+        {
+          "title": "Burning of Magnesium Ribbon in Air",
+          "description": "Tongs holding cleaned magnesium ribbon above a burner flame, collecting white MgO powder in a watch glass.",
+          "labels": ["Pair of Tongs", "Magnesium Ribbon", "Burner Flame", "Watch Glass with Magnesium Oxide"]
+        }
+      ]
+    },
+    {
+      "section_id": "sec-19-tables",
+      "section_type": "tables_and_comparisons",
+      "title": "Tables and Comparisons",
+      "question_source": "summary",
+      "table": {
+        "headers": ["Property", "Oxidation", "Reduction"],
+        "rows": [
+          ["Oxygen transfer", "Gain of oxygen atoms", "Loss of oxygen atoms"],
+          ["Hydrogen transfer", "Loss of hydrogen atoms", "Gain of hydrogen atoms"],
+          ["Electron view", "Loss of electrons (OIL)", "Gain of electrons (RIG)"],
+          ["Example in CuO+H2->Cu+H2O", "H2 oxidised to H2O", "CuO reduced to Cu"]
+        ]
+      }
+    },
+    {
+      "section_id": "sec-20-formulas",
+      "section_type": "formulas_and_calculations",
+      "title": "Key Chemical Equations Reference",
+      "question_source": "summary",
+      "formulas": [
+        { "name": "Slaking of Lime", "expression": "CaO(s) + H2O(l) -> Ca(OH)2(aq) + Heat", "note": "Exothermic combination" },
+        { "name": "Whitewashing Finish", "expression": "Ca(OH)2(aq) + CO2(g) -> CaCO3(s) + H2O(l)", "note": "Forms shiny calcium carbonate layer" },
+        { "name": "Thermal Decomposition of Ferrous Sulphate", "expression": "2FeSO4(s) -> Fe2O3(s) + SO2(g) + SO3(g)", "note": "Green crystals turn reddish-brown" },
+        { "name": "Decomposition of Lead Nitrate", "expression": "2Pb(NO3)2(s) -> 2PbO(s) + 4NO2(g) + O2(g)", "note": "Brown NO2 fumes evolved" }
+      ]
+    },
+    {
+      "section_id": "sec-22-activities",
+      "section_type": "activities_and_experiments",
+      "title": "Activities and Experiments",
+      "question_source": "summary",
+      "bullets": [
+        "Activity 1.1: Burn cleaned Mg ribbon -> white MgO ash formed (combination & oxidation).",
+        "Activity 1.3: Add dilute H2SO4/HCl to zinc granules -> brisk effervescence of H2 gas; conical flask feels warm (exothermic displacement).",
+        "Activity 1.10: Mix Na2SO4(aq) with BaCl2(aq) -> immediate white insoluble BaSO4 precipitate (double displacement)."
+      ]
+    },
+    {
+      "section_id": "sec-25-application",
+      "section_type": "application_based_questions",
+      "title": "Application-based Questions",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "A shiny brown element 'X' on heating in air becomes black. Name 'X' and the black compound formed.",
+          "answer": "Element 'X' is Copper (Cu). On heating in air it forms black Copper(II) oxide (CuO): 2Cu + O2 -> 2CuO.",
+          "marks": 2,
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "sec-26-hots",
+      "section_type": "higher_order_thinking_questions",
+      "title": "Higher Order Thinking Questions (HOTS)",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "Why can't we store silver nitrate solution in a copper container?",
+          "answer": "Copper lies above silver in the reactivity series, so copper will slowly displace silver from AgNO3 solution (Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag), corroding the vessel and spoiling the solution.",
+          "marks": 3,
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "sec-28-revision",
+      "section_type": "chapter_revision_notes",
+      "title": "Quick Revision Notes",
+      "question_source": "summary",
+      "bullets": [
+        "Conservation of mass => Equal atom count for every element on LHS and RHS.",
+        "5 Core Reaction Types: Combination, Decomposition, Displacement, Double Displacement, Redox.",
+        "Corrosion (iron rusting Fe2O3·xH2O, silver blackening Ag2S, copper green basic carbonate) weakens metals.",
+        "Prevent rancidity with airtight containers, refrigeration, antioxidants (BHA/BHT), or nitrogen flushing."
+      ]
+    },
+    {
+      "section_id": "sec-29-worksheet",
+      "section_type": "practice_worksheet",
+      "title": "Practice Worksheet",
+      "question_source": "ai_practice",
+      "qa_items": [
+        { "question": "Balance: HNO3 + Ca(OH)2 -> Ca(NO3)2 + H2O", "answer": "2HNO3 + Ca(OH)2 -> Ca(NO3)2 + 2H2O", "marks": 1, "question_source": "ai_practice" },
+        { "question": "Balance: BaCl2 + H2SO4 -> BaSO4 + HCl", "answer": "BaCl2 + H2SO4 -> BaSO4 + 2HCl", "marks": 1, "question_source": "ai_practice" }
+      ]
+    },
+    {
+      "section_id": "sec-30-quiz",
+      "section_type": "chapter_quiz_answer_key",
+      "title": "Chapter Quiz & Complete Answer Key",
+      "question_source": "ai_practice",
+      "mcqs": [
+        {
+          "question": "Which gas turns limewater milky during decomposition of limestone?",
+          "options": ["Oxygen", "Hydrogen", "Carbon dioxide", "Nitrogen dioxide"],
+          "correct_index": 2,
+          "explanation": "CaCO3 —(Heat)→ CaO + CO2; CO2 reacts with Ca(OH)2 to form milky CaCO3 precipitate."
+        },
+        {
+          "question": "Which process prevents rusting of iron by coating it with zinc?",
+          "options": ["Rancidity", "Galvanization", "Reduction", "Neutralization"],
+          "correct_index": 1,
+          "explanation": "Coating iron or steel with a protective layer of zinc is called galvanization."
+        }
+      ]
+    }
+  ]
+}
