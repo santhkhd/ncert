@@ -1,10 +1,27 @@
 {
   "repository": "ncert-learning-content",
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T09:38:54Z",
-  "total_chapters": 1,
-  "published_chapters": 1,
+  "generated_at": "2026-12-05T12:36:00Z",
+  "total_chapters": 2,
+  "published_chapters": 2,
   "chapters": [
+    {
+      "class": 1,
+      "subject": "English",
+      "subject_slug": "english",
+      "chapter_number": 1,
+      "chapter_id": "class-01-english-chapter-01",
+      "chapter_title": "Two Little Hands",
+      "textbook": "Mridang",
+      "language": "English",
+      "json_path": "class-01/english/chapter-01.json",
+      "json_url": "https://raw.githubusercontent.com/santhkhd/ncert/main/class-01/english/chapter-01.json",
+      "pdf_url": "https://ncert.nic.in/textbook/pdf/aemr101.pdf",
+      "content_version": 1,
+      "status": "published",
+      "verified": false,
+      "last_updated": "2026-12-05"
+    },
     {
       "class": 10,
       "subject": "Science",

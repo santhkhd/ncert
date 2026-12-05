@@ -1,0 +1,856 @@
+{
+  "id": "class-01-english-chapter-01",
+  "schema_version": "1.0",
+  "class": 1,
+  "subject": "English",
+  "chapter_number": 1,
+  "chapter_title": "Two Little Hands",
+  "textbook": "Mridang",
+  "language": "English",
+  "status": "published",
+  "verified": false,
+  "content_version": 1,
+  "disclaimer": "These study notes, explanations, and answers are AI-generated using ChatGPT. They are provided for educational and revision purposes only. While efforts have been made to ensure accuracy, some information or answers may contain errors. Students are advised to verify answers with their NCERT textbooks and teachers. These notes are not an official NCERT publication.",
+  "source": {
+    "pdf_url": "https://ncert.nic.in/textbook/pdf/aemr101.pdf",
+    "page_start": null,
+    "page_end": null
+  },
+  "sections": [
+    {
+      "section_id": "s01",
+      "section_type": "chapter_introduction",
+      "title": "1. Chapter Introduction",
+      "question_source": "summary",
+      "content": "Two Little Hands is a simple and enjoyable rhyme about the different parts of our body. It introduces children to hands, legs, eyes and head through easy words and playful actions.\n\nMain Theme: Knowing our body and enjoying simple movements.\n\nKey Message: Our body has different parts. We use them for different activities every day.",
+      "bullets": [
+        "Unit: My Family and Me"
+      ]
+    },
+    {
+      "section_id": "s02",
+      "section_type": "learning_objectives",
+      "title": "2. Learning Objectives",
+      "question_source": "summary",
+      "bullets": [
+        "Identify hands, legs, eyes and head.",
+        "Understand simple English words related to body parts.",
+        "Listen to and recite a short rhyme.",
+        "Follow simple action instructions.",
+        "Recognise action words such as clap and tap.",
+        "Develop listening, speaking and observation skills.",
+        "Connect the rhyme with everyday activities."
+      ]
+    },
+    {
+      "section_id": "s03",
+      "section_type": "detailed_explanation",
+      "title": "3. Complete Rhyme and Explanation",
+      "question_source": "summary",
+      "bullets": [
+        "Two little hands",
+        "go clap, clap, clap.",
+        "Two little legs",
+        "go tap, tap, tap.",
+        "Two little eyes",
+        "are open wide.",
+        "One little head",
+        "goes side to side."
+      ],
+      "topics": [
+        {
+          "heading": "Two little hands go clap, clap, clap.",
+          "explanation": "We have two hands. We can bring our hands together to make a clapping sound.",
+          "example": "We clap when we enjoy a song or appreciate someone."
+        },
+        {
+          "heading": "Two little legs go tap, tap, tap.",
+          "explanation": "We have two legs. We can move our legs and tap our feet on the ground.",
+          "example": "We use our legs to walk, run and dance."
+        },
+        {
+          "heading": "Two little eyes are open wide.",
+          "explanation": "We have two eyes. We use our eyes to see the things around us.",
+          "example": "We see our parents, friends, flowers and birds with our eyes."
+        },
+        {
+          "heading": "One little head goes side to side.",
+          "explanation": "We have one head. We can gently move our head from one side to another.",
+          "example": "We can move our head while listening to music."
+        }
+      ]
+    },
+    {
+      "section_id": "s04",
+      "section_type": "topic_wise_explanation",
+      "title": "4. Topic-wise Explanation",
+      "question_source": "summary",
+      "topics": [
+        {
+          "heading": "Our Hands",
+          "explanation": "We have two hands. We use them to clap, write, draw, eat and hold things.",
+          "example": "Clapping hands, Holding a pencil, Eating food, Washing hands"
+        },
+        {
+          "heading": "Our Legs",
+          "explanation": "We have two legs. They help us stand, walk, run and jump.",
+          "example": "Walking to school, Running in the playground, Jumping during play"
+        },
+        {
+          "heading": "Our Eyes",
+          "explanation": "We have two eyes. They help us see colours, people, objects and nature.",
+          "example": "Seeing a red flower, Reading a picture book, Watching birds"
+        },
+        {
+          "heading": "Our Head",
+          "explanation": "We have one head. Our head contains our brain, eyes, ears, nose and mouth. We can gently turn our head from side to side.",
+          "example": "Looking left, Looking right, Listening to someone speaking"
+        }
+      ]
+    },
+    {
+      "section_id": "s05",
+      "section_type": "key_concepts",
+      "title": "5. Key Concepts",
+      "question_source": "summary",
+      "topics": [
+        {
+          "heading": "Body Parts",
+          "explanation": "Different parts of our body help us perform different activities.",
+          "example": ""
+        },
+        {
+          "heading": "Number of Body Parts",
+          "explanation": "We have two hands, two legs, two eyes and one head.",
+          "example": ""
+        },
+        {
+          "heading": "Actions",
+          "explanation": "Clap and tap are action words.",
+          "example": ""
+        },
+        {
+          "heading": "Movement",
+          "explanation": "Our body parts help us move and interact with the world.",
+          "example": ""
+        },
+        {
+          "heading": "Observation",
+          "explanation": "Our eyes help us see and observe things around us.",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "section_id": "s06",
+      "section_type": "vocabulary_meanings",
+      "title": "6. Important Words and Meanings",
+      "question_source": "summary",
+      "terms": [
+        {
+          "term": "Little",
+          "meaning": "Small",
+          "example": ""
+        },
+        {
+          "term": "Hands",
+          "meaning": "Parts of our body at the ends of our arms",
+          "example": ""
+        },
+        {
+          "term": "Clap",
+          "meaning": "To bring both hands together to make a sound",
+          "example": ""
+        },
+        {
+          "term": "Legs",
+          "meaning": "Body parts that help us walk and run",
+          "example": ""
+        },
+        {
+          "term": "Tap",
+          "meaning": "To touch or hit something lightly",
+          "example": ""
+        },
+        {
+          "term": "Eyes",
+          "meaning": "Body parts that help us see",
+          "example": ""
+        },
+        {
+          "term": "Open",
+          "meaning": "Not closed",
+          "example": ""
+        },
+        {
+          "term": "Wide",
+          "meaning": "Open fully or broadly",
+          "example": ""
+        },
+        {
+          "term": "Head",
+          "meaning": "The uppermost part of our body",
+          "example": ""
+        },
+        {
+          "term": "Side",
+          "meaning": "One direction or part",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "section_id": "s07",
+      "section_type": "important_points",
+      "title": "7. Important Points to Remember",
+      "question_source": "summary",
+      "bullets": [
+        "We have two hands.",
+        "We have two legs.",
+        "We have two eyes.",
+        "We have one head.",
+        "Hands help us clap.",
+        "Legs help us walk and run.",
+        "Eyes help us see.",
+        "We can move our head from side to side.",
+        "Clap and tap are action words."
+      ]
+    },
+    {
+      "section_id": "s08",
+      "section_type": "important_diagrams_labels",
+      "title": "8. Picture-based Learning",
+      "question_source": "summary",
+      "bullets": [
+        "We use our hands to eat food.",
+        "We use our legs to walk to school.",
+        "We use our eyes to see colourful flowers.",
+        "We use our head to look around."
+      ],
+      "diagrams": [
+        {
+          "title": "Two hands",
+          "description": "Show both hands and clap three times.",
+          "labels": [
+            "Left hand",
+            "Right hand"
+          ]
+        },
+        {
+          "title": "Two legs",
+          "description": "Stand safely and gently tap your feet.",
+          "labels": [
+            "Left leg",
+            "Right leg"
+          ]
+        },
+        {
+          "title": "Two eyes",
+          "description": "Point to both eyes.",
+          "labels": [
+            "Left eye",
+            "Right eye"
+          ]
+        },
+        {
+          "title": "One head",
+          "description": "Gently turn your head from left to right.",
+          "labels": [
+            "Head"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "s09",
+      "section_type": "tables_and_comparisons",
+      "title": "9. Body Parts and Their Uses",
+      "question_source": "summary",
+      "table": {
+        "headers": [
+          "Body Part",
+          "Number",
+          "Use"
+        ],
+        "rows": [
+          [
+            "Hands",
+            "2",
+            "Clapping and holding things"
+          ],
+          [
+            "Legs",
+            "2",
+            "Walking and running"
+          ],
+          [
+            "Eyes",
+            "2",
+            "Seeing"
+          ],
+          [
+            "Head",
+            "1",
+            "Thinking and looking around"
+          ]
+        ]
+      }
+    },
+    {
+      "section_id": "s10",
+      "section_type": "activities_and_experiments",
+      "title": "10. Fun Learning Activities",
+      "question_source": "summary",
+      "topics": [
+        {
+          "heading": "Clap Three Times",
+          "explanation": "• Raise both hands.\n• Bring your hands together.\n• Clap three times.\n• Say clap, clap, clap.",
+          "example": "Recognising hands and the action word clap."
+        },
+        {
+          "heading": "Tap Your Feet",
+          "explanation": "• Stand safely.\n• Tap your feet gently three times.\n• Say tap, tap, tap.",
+          "example": "Recognising legs and movement."
+        },
+        {
+          "heading": "Find Your Body Parts",
+          "explanation": "• Point to your hands.\n• Point to your legs.\n• Point to your eyes.\n• Point to your head.",
+          "example": "Identifying body parts."
+        },
+        {
+          "heading": "Sing and Act",
+          "explanation": "• Sing the rhyme slowly.\n• Perform the actions.\n• Repeat the rhyme with your teacher or family.",
+          "example": "Developing speaking, listening and coordination skills."
+        }
+      ]
+    },
+    {
+      "section_id": "s11",
+      "section_type": "textbook_questions_answers",
+      "title": "11. Textbook Questions and Answers",
+      "question_source": "textbook",
+      "content": "The supplied textbook excerpt contains the rhyme and the instruction Let us sing. It does not contain a separate written question-and-answer exercise. The following are the learning prompts directly based on the printed rhyme, not additional official NCERT questions."
+    },
+    {
+      "section_id": "s12",
+      "section_type": "one_word_questions",
+      "title": "12. One-word Answers",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "Which body part helps us see?",
+          "answer": "Eyes",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Which body part helps us clap?",
+          "answer": "Hands",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "How many heads do we have?",
+          "answer": "One",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "How many legs do we have?",
+          "answer": "Two",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Which body parts help us walk?",
+          "answer": "Legs",
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "s13",
+      "section_type": "very_short_answer_questions",
+      "title": "13. Very Short Answer Questions",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "How many hands do we have?",
+          "answer": "We have two hands.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "What do our hands do in the rhyme?",
+          "answer": "They clap.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "What do our legs do in the rhyme?",
+          "answer": "They tap.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "What do our eyes help us do?",
+          "answer": "They help us see.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Which way does the head move?",
+          "answer": "Side to side.",
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "s14",
+      "section_type": "short_answer_questions",
+      "title": "14. Short Answer Questions",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "Name four body parts in the rhyme.",
+          "answer": "Hands, legs, eyes and head.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "What can we do with our hands?",
+          "answer": "We can clap, write, draw and hold things with our hands.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Why do we need our legs?",
+          "answer": "We need our legs to stand, walk, run and jump.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Why are our eyes important?",
+          "answer": "Our eyes help us see people, places and things.",
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "s15",
+      "section_type": "grammar_and_language_practice",
+      "title": "15. English Language Practice",
+      "question_source": "ai_practice",
+      "bullets": [
+        "I have two hands.",
+        "I have two legs.",
+        "I have two eyes.",
+        "I have one head."
+      ],
+      "terms": [
+        {
+          "term": "Clap",
+          "meaning": "Action word",
+          "example": "Clap your hands."
+        },
+        {
+          "term": "Tap",
+          "meaning": "Action word",
+          "example": "Tap your feet."
+        },
+        {
+          "term": "Open",
+          "meaning": "Action word",
+          "example": "Open your eyes."
+        },
+        {
+          "term": "Move",
+          "meaning": "Action word",
+          "example": "Move your head gently."
+        },
+        {
+          "term": "Hand -> Hands",
+          "meaning": "Singular & Plural",
+          "example": ""
+        },
+        {
+          "term": "Leg -> Legs",
+          "meaning": "Singular & Plural",
+          "example": ""
+        },
+        {
+          "term": "Eye -> Eyes",
+          "meaning": "Singular & Plural",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "section_id": "s16",
+      "section_type": "fill_in_the_blanks",
+      "title": "16. Fill in the Blanks",
+      "question_source": "ai_practice",
+      "content": "Choose the correct words to complete the sentences.",
+      "bullets": [
+        "Word Bank: hands, legs, eyes, head, clap"
+      ],
+      "qa_items": [
+        {
+          "question": "Two little ______ go clap, clap, clap.",
+          "answer": "hands",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Two little ______ go tap, tap, tap.",
+          "answer": "legs",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Two little ______ are open wide.",
+          "answer": "eyes",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "One little ______ goes side to side.",
+          "answer": "head",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "We ______ our hands.",
+          "answer": "clap",
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "s17",
+      "section_type": "multiple_choice_questions",
+      "title": "17. Multiple Choice Questions",
+      "question_source": "ai_practice",
+      "mcqs": [
+        {
+          "question": "How many hands do we have?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "correct_index": 1,
+          "explanation": "Correct answer: Two"
+        },
+        {
+          "question": "Which body part helps us see?",
+          "options": [
+            "Legs",
+            "Hands",
+            "Eyes"
+          ],
+          "correct_index": 2,
+          "explanation": "Correct answer: Eyes"
+        },
+        {
+          "question": "What do our hands do in the rhyme?",
+          "options": [
+            "Clap",
+            "Run",
+            "Sleep"
+          ],
+          "correct_index": 0,
+          "explanation": "Correct answer: Clap"
+        },
+        {
+          "question": "How many heads do we have?",
+          "options": [
+            "Two",
+            "One",
+            "Four"
+          ],
+          "correct_index": 1,
+          "explanation": "Correct answer: One"
+        },
+        {
+          "question": "Which body parts help us walk?",
+          "options": [
+            "Eyes",
+            "Legs",
+            "Ears"
+          ],
+          "correct_index": 1,
+          "explanation": "Correct answer: Legs"
+        }
+      ]
+    },
+    {
+      "section_id": "s18",
+      "section_type": "true_or_false",
+      "title": "18. True or False",
+      "question_source": "ai_practice",
+      "true_false_items": [
+        {
+          "statement": "We have two hands.",
+          "is_true": true,
+          "explanation": "Answer: True"
+        },
+        {
+          "statement": "We have three eyes.",
+          "is_true": false,
+          "explanation": "Answer: False"
+        },
+        {
+          "statement": "Our legs help us walk.",
+          "is_true": true,
+          "explanation": "Answer: True"
+        },
+        {
+          "statement": "We have one head.",
+          "is_true": true,
+          "explanation": "Answer: True"
+        },
+        {
+          "statement": "Our eyes help us clap.",
+          "is_true": false,
+          "explanation": "Answer: False"
+        }
+      ]
+    },
+    {
+      "section_id": "s19",
+      "section_type": "match_the_following",
+      "title": "19. Match the Following",
+      "question_source": "ai_practice",
+      "match_pairs": [
+        {
+          "left": "Hands",
+          "right": "Clap"
+        },
+        {
+          "left": "Legs",
+          "right": "Walk"
+        },
+        {
+          "left": "Eyes",
+          "right": "See"
+        },
+        {
+          "left": "Head",
+          "right": "Move side to side"
+        }
+      ]
+    },
+    {
+      "section_id": "s20",
+      "section_type": "application_based_questions",
+      "title": "20. Everyday Life Application",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "You want to write your name. Which body part will you use?",
+          "answer": "Hands.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "You want to see a butterfly. Which body part will you use?",
+          "answer": "Eyes.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "You want to walk to your classroom. Which body parts will you use?",
+          "answer": "Legs.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Your teacher asks you to clap. What will you do?",
+          "answer": "I will clap my hands.",
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "s21",
+      "section_type": "activities_and_experiments",
+      "title": "21. Observation Worksheet",
+      "question_source": "ai_practice",
+      "content": "Observe yourself and complete the worksheet.",
+      "qa_items": [
+        {
+          "question": "Count your hands.",
+          "answer": "2",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Count your legs.",
+          "answer": "2",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Count your eyes.",
+          "answer": "2",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Count your head.",
+          "answer": "1",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Name one thing you do with your hands.",
+          "answer": "I clap.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Name one thing you do with your legs.",
+          "answer": "I walk.",
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "s22",
+      "section_type": "higher_order_thinking_questions",
+      "title": "22. Think and Answer",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "Can you clap without using your hands?",
+          "answer": "We normally use our hands to clap.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "What would happen if we closed our eyes?",
+          "answer": "We would not be able to see while our eyes are closed.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Can we walk without using our legs?",
+          "answer": "Our legs help us walk.",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Why should we take care of our body?",
+          "answer": "Our body helps us do our daily activities and stay active.",
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "s23",
+      "section_type": "chapter_revision_notes",
+      "title": "23. Quick Revision",
+      "question_source": "summary",
+      "content": "Memory Tip: Hands clap, legs tap, eyes see and head moves.",
+      "bullets": [
+        "Two hands – Clap.",
+        "Two legs – Tap.",
+        "Two eyes – See.",
+        "One head – Move side to side.",
+        "Clap and tap are action words.",
+        "The rhyme teaches us about our body parts."
+      ]
+    },
+    {
+      "section_id": "s24",
+      "section_type": "practice_worksheet",
+      "title": "24. Practice Worksheet",
+      "question_source": "ai_practice",
+      "qa_items": [
+        {
+          "question": "I have two ______.",
+          "answer": "hands",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "I have two ______.",
+          "answer": "legs",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Which body part helps you see?",
+          "answer": "Eyes",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Which body part helps you walk?",
+          "answer": "Legs",
+          "question_source": "ai_practice"
+        },
+        {
+          "question": "Recite the rhyme with actions.",
+          "answer": "Student should recite all eight lines with suitable actions.",
+          "question_source": "ai_practice"
+        }
+      ]
+    },
+    {
+      "section_id": "s25",
+      "section_type": "chapter_quiz_answer_key",
+      "title": "25. Chapter Quiz and Answer Key",
+      "question_source": "ai_practice",
+      "bullets": [
+        "1. Two",
+        "2. Hands",
+        "3. Legs",
+        "4. Clap",
+        "5. One"
+      ],
+      "mcqs": [
+        {
+          "question": "How many eyes do we have?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "correct_index": 1,
+          "explanation": "Correct answer: Two"
+        },
+        {
+          "question": "What do we use to clap?",
+          "options": [
+            "Hands",
+            "Eyes",
+            "Legs"
+          ],
+          "correct_index": 0,
+          "explanation": "Correct answer: Hands"
+        },
+        {
+          "question": "Which body part helps us walk?",
+          "options": [
+            "Head",
+            "Legs",
+            "Eyes"
+          ],
+          "correct_index": 1,
+          "explanation": "Correct answer: Legs"
+        },
+        {
+          "question": "Complete: Two little hands go ______.",
+          "options": [
+            "tap",
+            "clap",
+            "sleep"
+          ],
+          "correct_index": 1,
+          "explanation": "Correct answer: clap"
+        },
+        {
+          "question": "How many heads do we have?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "correct_index": 0,
+          "explanation": "Correct answer: One"
+        }
+      ]
+    },
+    {
+      "section_id": "s26",
+      "section_type": "important_points",
+      "title": "26. Good Habits and Body Safety",
+      "question_source": "summary",
+      "bullets": [
+        "Habit: Wash your hands before eating.",
+        "Habit: Wash your hands after playing.",
+        "Habit: Keep your eyes clean.",
+        "Habit: Eat healthy food.",
+        "Habit: Exercise and play safely.",
+        "Habit: Keep your body clean.",
+        "Safety: Do not rub your eyes with dirty hands.",
+        "Safety: Do not push or hit others while playing.",
+        "Safety: Do not run on slippery floors.",
+        "Safety: Move your head and body gently during activities."
+      ]
+    }
+  ]
+}

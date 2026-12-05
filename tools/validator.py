@@ -207,10 +207,10 @@ def validate_chapter_dict(data: Dict[str, Any], source_label: str = "") -> Valid
             exp = str(mcq.get("explanation", "")).strip()
             if not mq:
                 report.errors.append(f"{sid}.mcqs[{m_idx}] missing question")
-            if not isinstance(opts, list) or len(opts) != 4 or any(not str(o).strip() for o in opts):
-                report.errors.append(f"{sid}.mcqs[{m_idx}] must have 4 non-empty options")
-            if not isinstance(ans_idx, int) or not (0 <= ans_idx <= 3):
-                report.errors.append(f"{sid}.mcqs[{m_idx}] correct_index must be 0..3")
+            if not isinstance(opts, list) or not (2 <= len(opts) <= 6) or any(not str(o).strip() for o in opts):
+                report.errors.append(f"{sid}.mcqs[{m_idx}] must have 2..6 non-empty options")
+            if not isinstance(ans_idx, int) or not (0 <= ans_idx < (len(opts) if isinstance(opts, list) else 0)):
+                report.errors.append(f"{sid}.mcqs[{m_idx}] correct_index must match option index")
             if not exp:
                 report.warnings.append(f"{sid}.mcqs[{m_idx}] missing explanation")
             if isinstance(cls, int) and cls <= 2 and len(mq.split()) > 32:
